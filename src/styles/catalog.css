@@ -1,0 +1,98 @@
+/* Estilos específicos para el Catálogo y las Tarjetas de Servicios */
+
+:root {
+  --catalog-card-bg: rgba(255, 255, 255, 0.82);
+  --catalog-card-border: rgba(255, 255, 255, 0.95);
+  --catalog-card-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  --catalog-card-shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.12);
+  --catalog-price-bg-start: var(--primary);
+  --catalog-price-bg-end: var(--primary-dark);
+  --catalog-price-text: #ffffff;
+  --catalog-duration-bg: rgba(255, 255, 255, 0.6);
+  --catalog-duration-text: var(--text-secondary);
+}
+
+/* Tarjeta individual de servicio */
+.catalog-card {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background-color: var(--catalog-card-bg);
+  border: 1px solid var(--catalog-card-border);
+  border-radius: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--catalog-card-shadow);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  text-align: left;
+}
+
+.catalog-card:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: var(--catalog-card-shadow-hover);
+}
+
+/* Círculo con el número ordinal */
+.catalog-number-badge {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  background-color: color-mix(in srgb, var(--primary) 20%, transparent);
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+  flex-shrink: 0;
+}
+
+/* Etiqueta flotante de precio */
+.catalog-price-tag {
+  background: linear-gradient(135deg, var(--catalog-price-bg-start), var(--catalog-price-bg-end));
+  color: var(--catalog-price-text);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.375rem 1rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 30%, transparent);
+  white-space: nowrap;
+  flex-shrink: 0;
+  letter-spacing: 0.025em;
+}
+
+/* Cápsula de duración estimada */
+.catalog-duration-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  background-color: var(--catalog-duration-bg);
+  color: var(--catalog-duration-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.85rem;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--primary) 20%, transparent);
+}
+
+/* Botón Volver */
+.catalog-back-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.75rem;
+  border-radius: 9999px;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.catalog-back-button:hover {
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}

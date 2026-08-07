@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "./catalog.css";
+
+:root {
+  --bg-start: #fffbf4;
+  --bg-middle: #bbb4a9;
+  --bg-end: #EFE6DA;
+  --primary: #a5978c;
+  --primary-dark: #bbaa9e;
+
+  /* Colores de texto armonizados con el tema beige/mochaccino */
+  --text-primary: #836b65;
+  /* Cacao Moca Oscuro Cálido: Elegante, nítido y con excelente contraste */
+  --text-secondary: #6E5E55;
+  /* Bronce Taupe Suave: Armonioso, sofisticado y legible */
+  --whatsapp: #5ab99a;
+}
+
+@theme {
+  --color-bg-start: var(--bg-start);
+  --color-bg-middle: var(--bg-middle);
+  --color-bg-end: var(--bg-end);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-whatsapp: var(--whatsapp);
+}
+
+@layer base {
+
+  html,
+  body {
+    background-color: var(--bg-start);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", "Inter", "SF Pro Display", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
