@@ -1,14 +1,14 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import CardLink from '../components/CardLink';
-import { 
-  LogoIcon, 
-  WhatsAppIcon, 
-  InstagramIcon, 
-  FacebookIcon, 
-  TikTokIcon, 
-  SparklesIcon, 
-  ChevronRightIcon 
+import {
+  LogoIcon,
+  WhatsAppIcon,
+  InstagramIcon,
+  FacebookIcon,
+  TikTokIcon,
+  SparklesIcon,
+  ChevronRightIcon
 } from '../components/Icons';
 
 export default function Home() {
@@ -16,14 +16,14 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-bg-start via-bg-middle to-bg-end flex flex-col items-center justify-between p-4 sm:p-6 py-10 antialiased relative overflow-hidden">
-      
+
       {/* Background Radial Ambient Light Glow behind Logo */}
       <div className="absolute top-10 left-1/2 -translate-x-1/2 w-80 h-80 bg-primary/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-10 right-10 w-60 h-60 bg-primary/10 rounded-full blur-2xl pointer-events-none" />
 
       {/* Main Container */}
       <div className="w-full max-w-[420px] flex flex-col items-center my-auto relative z-10">
-        
+
         {/* Logo Avatar */}
         <div className="mb-8">
           <LogoIcon className="w-36 h-36 sm:w-40 sm:h-40" />
@@ -31,12 +31,12 @@ export default function Home() {
 
         {/* Bio / Tagline */}
         <p className="text-text-secondary text-center text-sm leading-relaxed mb-10 max-w-[350px] font-normal px-3">
-          Estética y Micropigmentación · 7 años de experiencia ofreciéndote los mejores servicios garantizados y a precios accesibles con materiales importados de excelente calidad.
+          Estética y Micropigmentación · 8 años de experiencia ofreciéndote los mejores servicios garantizados y a precios accesibles con materiales importados de excelente calidad.
         </p>
 
         {/* Link Stack */}
         <div className="flex flex-col gap-4 w-full mb-10">
-          
+
           {/* 1. WhatsApp */}
           <CardLink
             href="https://wa.me/59177953049"
